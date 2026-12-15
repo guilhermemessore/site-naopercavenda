@@ -20,7 +20,6 @@
 ## Próximos temas
 Formato: N. Título — tipo (guia | segmento | caso) — segmento/observação
 
-1. Mensagem de retorno no WhatsApp: 15 modelos prontos para copiar — guia
 3. Como calcular o ciclo de recompra de cada produto (com planilha de exemplo) — guia
 4. Pet shop: como lembrar o tutor do banho sem parecer insistente — segmento — pet shop
 5. Quanto custa a API oficial do WhatsApp para pequenas empresas — guia
@@ -45,6 +44,7 @@ Formato: N. Título — tipo (guia | segmento | caso) — segmento/observação
 24. Caso simulado: café especial vendido por assinatura informal no WhatsApp — caso — alimentos
 
 ## Publicados
+- 2026-12-15 — Mensagem de retorno no WhatsApp: 15 modelos prontos para copiar (guia)
 - 2026-12-11 — Lembrete de retorno para clínica de estética: quando mandar e o que escrever (segmento — estética)
 - 2026-12-07 — Como fazer o cliente voltar a comprar (guia)
 - 2026-12-07 — 4 casos simulados: estética, granola, pet shop, barbearia

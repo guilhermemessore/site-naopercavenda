@@ -151,5 +151,48 @@
         "r": "Não. No plano Manual (R$ 99/mês) você envia com um clique pelo WhatsApp da empresa, sem custo por mensagem. A API oficial da Meta é usada no plano Automático, a R$ 0,53 por disparo."
       }
     ]
+  },
+  {
+    "slug": "pet-shop-lembrete-banho-tutor",
+    "tipo": "segmento",
+    "segmento": "Pet shop",
+    "data": "2026-12-18",
+    "emoji": "🐾",
+    "cor": "var(--amber-soft)",
+    "h1": "Pet shop: como lembrar o tutor do banho sem parecer insistente",
+    "titulo": "Pet shop: como lembrar o tutor do banho sem insistir",
+    "descricao": "Como o pet shop pode lembrar o tutor do banho pelo WhatsApp sem parecer insistente: quando avisar, modelos de mensagem e erros que viram spam.",
+    "resumo": "Uma mensagem na época certa, com o nome do tutor e do pet e um horário sugerido. Se não responder, no máximo mais uma.",
+    "leitura_min": 6,
+    "palavras_chave": [
+      "lembrete de banho pet shop",
+      "mensagem para cliente pet shop WhatsApp",
+      "como fidelizar cliente pet shop",
+      "agenda de banho e tosa",
+      "lembrete de tosa"
+    ],
+    "corpo_html": "<p class=\"lead\">Para lembrar o tutor do banho sem parecer insistente, mande uma mensagem só, alguns dias antes da data que o pet shop combinou para aquele pet, com o nome do tutor e do animal, e com um horário já sugerido. Se ele não responder, mande no máximo mais uma, e pare por ali até o próximo ciclo.</p>\n<p>O que incomoda o tutor não é receber lembrete. É receber mensagem genérica, fora de hora, toda semana, sem ter nada a ver com o pet dele. Quando o lembrete chega na época certa e fala do Thor ou da Mel pelo nome, ele é lido como cuidado, não como propaganda.</p>\n\n<h2>Por que o tutor atrasa o banho</h2>\n<p>Quase nunca é falta de vontade. O tutor sabe que o cachorro precisa de banho, mas a semana passa, o fim de semana chega cheio, e quando ele percebe o pelo já está embolado. Aí ele liga, a agenda de sábado está lotada, e o banho fica para depois. Ou acaba sendo feito em outro lugar que tinha horário.</p>\n<p>Para o pet shop, isso significa duas coisas: horários vazios no meio da semana e clientes fiéis que, sem querer, viram clientes ocasionais. O lembrete na hora certa resolve as duas.</p>\n\n<h2>Primeiro passo: definir o intervalo de cada pet</h2>\n<p>Quem sabe de quanto em quanto tempo cada pet deve voltar é o pet shop, junto com o tutor. Raça, tipo de pelo, rotina da casa e o próprio serviço (banho, banho e tosa, tosa higiênica) mudam o intervalo. Nenhum sistema deveria chutar esse número.</p>\n<p>Uma forma simples de organizar é anotar o intervalo combinado na própria ficha do pet, logo no primeiro atendimento: \"banho a cada X dias\". A partir daí, a data do próximo lembrete sai sozinha da data do último banho.</p>\n<div class=\"scroll\"><table>\n<thead><tr><th>Serviço</th><th>Quem define o intervalo</th><th>Quando avisar</th></tr></thead>\n<tbody>\n<tr><td>Banho de rotina</td><td>Pet shop com o tutor, na primeira visita</td><td>2 a 3 dias antes da data</td></tr>\n<tr><td>Banho e tosa</td><td>Tosador, conforme o pelo e o corte</td><td>5 a 7 dias antes (a agenda de tosa enche antes)</td></tr>\n<tr><td>Tosa higiênica</td><td>Tosador</td><td>3 a 5 dias antes</td></tr>\n<tr><td>Ração e produtos de uso contínuo</td><td>Pelo tamanho do pacote e o consumo que o tutor informou</td><td>Alguns dias antes de acabar</td></tr>\n</tbody></table></div>\n<p class=\"nota\">Esses prazos de aviso são um ponto de partida. Se a sua agenda costuma lotar com mais antecedência, avise antes.</p>\n\n<h2>Como escrever o lembrete sem parecer insistente</h2>\n<ul>\n<li><b>Nome do tutor e do pet.</b> \"Oi, Renata! O Thor...\" mostra que a mensagem é para ela, não para uma lista.</li>\n<li><b>Motivo claro.</b> \"Faz 15 dias do último banho\" ou \"está chegando a data que combinamos\".</li>\n<li><b>Horário sugerido.</b> Oferecer dois horários facilita a resposta e ajuda a preencher os dias mais vazios.</li>\n<li><b>Sem pressão.</b> Nada de \"última chance\" ou \"não perca\". É um lembrete, não uma oferta.</li>\n<li><b>Saída fácil.</b> Uma linha avisando que, se não quiser mais receber, é só responder SAIR.</li>\n</ul>\n<p><b>Lembrete de banho</b></p>\n<div class=\"msg\">Oi, Renata! Aqui é a Bia, do Pet Shop Exemplo 🐾 Está chegando a data do banho do Thor. Tenho horário na quarta às 10h ou na quinta às 15h. Algum fica bom para vocês?</div>\n<p><b>Lembrete de banho e tosa</b></p>\n<div class=\"msg\">Oi, Carlos! A Mel está completando o intervalo da tosa que combinamos. Quer que eu reserve um horário na semana que vem? Posso buscar e levar, como da última vez.</div>\n<p><b>Segundo lembrete (só um)</b></p>\n<div class=\"msg\">Oi, Renata! Passando só para lembrar do banho do Thor. Se essa semana estiver corrida, tudo bem, é só me dizer quando fica melhor.</div>\n<p><b>Banho e ração juntos</b></p>\n<div class=\"msg\">Oi, Paula! O banho da Luna está chegando e a ração dela também deve estar no fim. Quer que eu separe um saco e já deixe para levar junto no dia do banho?</div>\n<p>Se quiser mais textos para adaptar, o post <a href=\"modelos-mensagem-retorno-whatsapp.html\">15 modelos de mensagem de retorno no WhatsApp</a> tem opções para várias situações.</p>\n\n<h2>O que deixa o lembrete com cara de spam</h2>\n<ul>\n<li><b>Mandar a mesma promoção para todo mundo.</b> Lista de transmissão com \"banho com 10% hoje\" não é lembrete. O tutor que deu banho ontem recebe junto e silencia o número.</li>\n<li><b>Mandar toda semana.</b> Se o intervalo do pet é de 15 dias, uma mensagem a cada ciclo basta.</li>\n<li><b>Mensagem longa.</b> Se não cabe na prévia da notificação, corte.</li>\n<li><b>Horário ruim.</b> Prefira o horário comercial. Mensagem de pet shop às 22h incomoda.</li>\n<li><b>Continuar mandando depois do \"não, obrigado\".</b> Se o tutor pediu para parar, pare.</li>\n</ul>\n\n<h2>Banho e ração no mesmo cuidado</h2>\n<p>Muitos pet shops vendem serviço e produto para o mesmo tutor. Vale tratar os dois como lembretes separados, cada um com seu prazo: o banho pelo intervalo combinado, a ração pelo tamanho do pacote e pelo consumo que o tutor contou. Quando as duas datas caem na mesma semana, uma mensagem só resolve tudo, como no último modelo acima.</p>\n<p>Para ver isso funcionando num pet shop fictício, com a conta aberta, leia o <a href=\"caso-pet-shop-banho-racao.html\">caso simulado do pet shop com banho e ração</a>.</p>\n\n<h2>Uma rotina de 10 minutos por dia</h2>\n<ol>\n<li>Pela manhã, veja quais pets estão chegando na data do banho, da tosa ou da ração.</li>\n<li>Mande o lembrete para cada tutor, com o nome dele e do pet.</li>\n<li>Marque quem respondeu e já encaixe na agenda.</li>\n<li>Para quem não respondeu há alguns dias, mande o segundo lembrete. Depois disso, espere o próximo ciclo.</li>\n</ol>\n<p>Com poucos clientes, dá para fazer isso numa planilha. Com centenas de pets, fica difícil saber todo dia quem chamar, e é aí que o tutor esquece.</p>\n<p>O Não Perca Venda faz essa parte. Você conecta sua planilha (Excel ou Google) ou o sistema que já usa, informa o intervalo de cada serviço e produto, e o painel mostra quem chamar hoje, com a mensagem pronta e o nome do tutor. No plano Manual (R$ 99/mês), você envia com um clique pelo WhatsApp do pet shop, sem custo por mensagem. No Automático, os envios saem pela API oficial da Meta, a R$ 0,53 por disparo. Depois, o painel mostra quem respondeu e quem voltou. Os dados usados são só nome, telefone, item e data, e quem pede para sair deixa de receber.</p>\n<p>Veja mais na página para <a href=\"../para/pet-shops.html\">pet shops</a>, faça a conta na <a href=\"../#calculadora\">calculadora</a> ou peça uma <a href=\"../#demo\">demonstração</a>.</p>\n",
+    "faq": [
+      {
+        "p": "De quanto em quanto tempo devo lembrar o tutor do banho?",
+        "r": "Uma vez por ciclo, alguns dias antes da data combinada para aquele pet. O intervalo é definido pelo pet shop com o tutor, conforme o pet e o serviço."
+      },
+      {
+        "p": "E se o tutor não responder o lembrete?",
+        "r": "Mande no máximo um segundo lembrete alguns dias depois. Se ainda assim não houver resposta, espere o próximo ciclo."
+      },
+      {
+        "p": "Posso usar lista de transmissão para lembrar todos os tutores?",
+        "r": "Não é o ideal. A mesma mensagem para todos, no mesmo dia, parece propaganda. O lembrete funciona porque fala com aquele tutor, sobre aquele pet, na época certa."
+      },
+      {
+        "p": "O Não Perca Venda sabe sozinho quando cada pet precisa de banho?",
+        "r": "Não. Quem define o intervalo de cada serviço e produto é o pet shop. Com esse prazo e a data do último atendimento, o painel mostra quem chamar hoje com a mensagem pronta."
+      },
+      {
+        "p": "Quanto custa enviar os lembretes?",
+        "r": "No plano Manual são R$ 99 por mês, com envio em um clique pelo WhatsApp do pet shop e sem custo por mensagem. No Automático, pela API oficial da Meta, são R$ 0,53 por disparo."
+      }
+    ]
   }
 ]

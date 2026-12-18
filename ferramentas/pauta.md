@@ -21,7 +21,6 @@
 Formato: N. Título — tipo (guia | segmento | caso) — segmento/observação
 
 3. Como calcular o ciclo de recompra de cada produto (com planilha de exemplo) — guia
-4. Pet shop: como lembrar o tutor do banho sem parecer insistente — segmento — pet shop
 5. Quanto custa a API oficial do WhatsApp para pequenas empresas — guia
 6. Caso simulado: loja de suplementos que oferece a reposição no dia 25 — caso — suplementos
 7. WhatsApp Business ou API oficial: qual usar para lembrete de recompra — guia
@@ -44,6 +43,7 @@ Formato: N. Título — tipo (guia | segmento | caso) — segmento/observação
 24. Caso simulado: café especial vendido por assinatura informal no WhatsApp — caso — alimentos
 
 ## Publicados
+- 2026-12-18 — Pet shop: como lembrar o tutor do banho sem parecer insistente (segmento — pet shop)
 - 2026-12-15 — Mensagem de retorno no WhatsApp: 15 modelos prontos para copiar (guia)
 - 2026-12-11 — Lembrete de retorno para clínica de estética: quando mandar e o que escrever (segmento — estética)
 - 2026-12-07 — Como fazer o cliente voltar a comprar (guia)

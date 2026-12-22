@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como calcular o ciclo de recompra (com planilha) | Não Perca Venda</title>
+<meta name="description" content="Passo a passo para calcular o ciclo de recompra de cada produto numa planilha do Excel ou Google, com fórmulas prontas e por que usar a mediana.">
+<link rel="canonical" href="https://www.naopercavenda.com.br/blog/como-calcular-ciclo-de-recompra.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Não Perca Venda">
+<meta property="og:url" content="https://www.naopercavenda.com.br/blog/como-calcular-ciclo-de-recompra.html">
+<meta property="og:title" content="Como calcular o ciclo de recompra de cada produto (com planilha de exemplo)">
+<meta property="og:description" content="Passo a passo para calcular o ciclo de recompra de cada produto numa planilha do Excel ou Google, com fórmulas prontas e por que usar a mediana.">
+<meta property="og:image" content="https://www.naopercavenda.com.br/img/og-naopercavenda.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "headline": "Como calcular o ciclo de recompra (com planilha)",
+   "description": "Passo a passo para calcular o ciclo de recompra de cada produto numa planilha do Excel ou Google, com fórmulas prontas e por que usar a mediana.",
+   "inLanguage": "pt-BR",
+   "datePublished": "2026-12-22",
+   "dateModified": "2026-12-22",
+   "mainEntityOfPage": "https://www.naopercavenda.com.br/blog/como-calcular-ciclo-de-recompra.html",
+   "image": "https://www.naopercavenda.com.br/img/og-naopercavenda.jpg",
+   "keywords": "ciclo de recompra, como calcular ciclo de recompra, frequência de compra do cliente, planilha de recompra, intervalo entre compras",
+   "author": {
+    "@type": "Organization",
+    "name": "Não Perca Venda",
+    "url": "https://www.naopercavenda.com.br/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Não Perca Venda",
+    "url": "https://www.naopercavenda.com.br/"
+   },
+   "isPartOf": {
+    "@type": "Blog",
+    "name": "Blog Não Perca Venda",
+    "url": "https://www.naopercavenda.com.br/blog/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://www.naopercavenda.com.br/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://www.naopercavenda.com.br/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Como calcular o ciclo de recompra de cada produto (com planilha de exemplo)",
+     "item": "https://www.naopercavenda.com.br/blog/como-calcular-ciclo-de-recompra.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Por que usar a mediana e não a média?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Porque intervalos muito longos de poucos clientes, como uma viagem ou uma compra em outro lugar, puxam a média para cima. A mediana mostra o intervalo em que a maioria realmente volta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quantas compras preciso para o cálculo ser confiável?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Com menos de uns 10 intervalos por item, o número ainda oscila bastante. Até ter mais histórico, use a duração do produto ou o intervalo que você recomenda."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Funciona para serviços, não só produtos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. A conta é a mesma: dias entre um atendimento e o seguinte do mesmo cliente. Compare o resultado com o intervalo que você recomenda."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O Não Perca Venda calcula o ciclo sozinho?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. Quem define o prazo de retorno de cada item é o dono. O sistema usa esse prazo e a data da última compra para mostrar quem chamar hoje, com a mensagem pronta."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+:root{--bg:#F3F7F2;--card:#fff;--ink:#13211A;--mut:#55645C;--line:#DCE5DB;--green:#1B7A55;--soft:#DDF0E4;--amber:#EBA92A;--amber-soft:#FCEFD2;--peach:#F7D9C6;--mint:#BFE6CF;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1713;--card:#16231C;--ink:#E7EFE9;--mut:#9DB0A5;--line:#273A2F;--green:#3DBE87;--soft:#163325;--amber:#F2BC4B;--amber-soft:#3A2E12;--peach:#4A3326;--mint:#1F4A35;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Figtree,system-ui,sans-serif}
+a{color:var(--green)}
+.nav{border-bottom:1px solid var(--line);background:var(--bg)}
+.nav div,.art,footer div{max-width:760px;margin:0 auto;padding:0 20px}
+.wide .nav div,.wide .art,.wide footer div{max-width:1040px}
+.nav div{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px}
+.nav a.logo{font-weight:800;text-decoration:none;color:var(--ink)}
+.nav nav{display:flex;gap:18px;align-items:center}
+.nav nav a:not(.btn){color:var(--mut);text-decoration:none;font-weight:600;font-size:15px}
+.btn{display:inline-block;background:var(--green);color:#fff;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:999px}
+@media (prefers-color-scheme:dark){.btn{color:#08130E}}
+.crumb{font-size:14px;color:var(--mut);margin:28px 0 8px}
+h1{font-size:clamp(2rem,5vw,2.8rem);line-height:1.1;margin:0 0 16px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:1.6rem;line-height:1.2;margin:48px 0 12px;letter-spacing:-.01em}
+h3{font-size:1.2rem;margin:28px 0 8px}
+.lead{font-size:1.15rem;color:var(--mut)}
+.tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--amber-soft);color:var(--ink);border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.meta{font-size:14px;color:var(--mut);margin:-6px 0 18px}
+.aviso{border-left:4px solid var(--amber);background:var(--card);border-radius:0 12px 12px 0;padding:12px 16px;font-size:15px;color:var(--mut);margin:20px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:20px 0}
+.chat{background:var(--soft);border-radius:18px;padding:16px;margin:16px 0;display:grid;gap:8px}
+.m{max-width:86%;padding:10px 14px;border-radius:14px;font-size:16px;line-height:1.5}
+.m.out{justify-self:end;background:var(--card);border-bottom-right-radius:4px}
+.m.in{justify-self:start;background:var(--mint);border-bottom-left-radius:4px}
+.msg{background:var(--soft);border-radius:14px 14px 14px 4px;padding:14px 16px;margin:12px 0;font-size:17px}
+table{width:100%;border-collapse:collapse;font-size:16px;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+th{background:var(--soft)}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;white-space:nowrap;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--soft);color:var(--green)}
+.nota{font-size:14px;color:var(--mut)}
+.cta{background:var(--amber-soft);border-radius:20px;padding:26px;margin:48px 0}
+.cta h2{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:20px 0}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--ink);display:grid;align-content:start}
+.card:hover{border-color:var(--green)}
+.card .top{height:110px;display:flex;align-items:center;justify-content:center;font-size:48px}
+.card .tx{padding:18px 20px 22px;display:grid;gap:6px}
+.card h3{margin:0;font-size:1.15rem;line-height:1.3}
+.card p{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
+.card .res{font-weight:800;color:var(--green);font-size:15px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:700;padding:14px 0}
+details p{margin-top:0}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0;font-size:14px;color:var(--mut)}
+footer ol{padding-left:18px}
+</style>
+</head>
+<body>
+<header class="nav"><div>
+  <a class="logo" href="../">Não Perca Venda</a>
+  <nav><a href="index.html">Blog</a><a class="btn" href="../#demo">Demonstração</a></nav>
+</div></header>
+<main class="art">
+<p class="crumb"><a href="../">Início</a> › <a href="index.html">Blog</a> › Guia</p>
+<article>
+<span class="tag">Guia</span>
+<h1>Como calcular o ciclo de recompra de cada produto (com planilha de exemplo)</h1>
+<p class="meta">22 de dezembro de 2026 · 6 min de leitura</p>
+<p class="lead">Para calcular o ciclo de recompra de um produto, pegue os clientes que já compraram aquele item mais de uma vez, conte quantos dias passaram entre uma compra e a seguinte e use o valor do meio dessa lista (a mediana). Esse número é o intervalo típico em que o cliente volta. Para produto de consumo, dá para conferir com uma conta simples: quantos dias o pacote dura no uso normal.</p>
+<p>Com isso em mãos, você sabe em que dia faz sentido lembrar cada cliente. Abaixo está o passo a passo numa planilha comum, com fórmulas que funcionam no Excel e no Google Planilhas, e os cuidados para o número não enganar.</p>
+
+<h2>O que é o ciclo de recompra, na prática</h2>
+<p>É o tempo que um cliente leva, em geral, para comprar de novo o mesmo produto ou serviço. A granola de 500 g que dura umas três semanas, o corte de cabelo que volta a pedir tesoura em um mês, a ração que acaba no fim do saco, o filtro que precisa de troca a cada tantos meses.</p>
+<p>Cada item tem o seu ciclo, e ele é do seu negócio. Duas lojas que vendem o mesmo produto podem ter ciclos diferentes, porque o público e o tamanho das embalagens mudam. Por isso vale calcular com os seus dados, e não copiar um número da internet. Se quiser entender por que esse número é a base para trazer o cliente de volta, o guia <a href="como-fazer-o-cliente-voltar-a-comprar.html">como fazer o cliente voltar a comprar</a> explica o raciocínio completo.</p>
+
+<h2>Passo 1: monte a planilha com três colunas</h2>
+<p>Você precisa de pouco: quem comprou, o que comprou e quando. Exporte do seu sistema ou do caderno de vendas e deixe assim, uma linha por compra:</p>
+<div class="scroll"><table>
+<thead><tr><th></th><th>A: Cliente</th><th>B: Item</th><th>C: Data</th><th>D: Dias desde a compra anterior</th></tr></thead>
+<tbody>
+<tr><td>2</td><td>Ana</td><td>Granola 500 g</td><td>02/09/2026</td><td></td></tr>
+<tr><td>3</td><td>Ana</td><td>Granola 500 g</td><td>23/09/2026</td><td>21</td></tr>
+<tr><td>4</td><td>Ana</td><td>Granola 500 g</td><td>14/10/2026</td><td>21</td></tr>
+<tr><td>5</td><td>Bruno</td><td>Granola 500 g</td><td>05/09/2026</td><td></td></tr>
+<tr><td>6</td><td>Bruno</td><td>Granola 500 g</td><td>25/09/2026</td><td>20</td></tr>
+</tbody></table></div>
+<p class="nota">Dados de exemplo, só para mostrar o formato.</p>
+<p>Ordene a planilha por Cliente, depois por Item e depois por Data (da mais antiga para a mais nova). Isso é importante: a fórmula do próximo passo compara cada linha com a de cima.</p>
+
+<h2>Passo 2: calcule os dias entre uma compra e outra</h2>
+<p>Na célula D3, cole a fórmula abaixo e arraste para baixo até o fim da planilha:</p>
+<p><code>=SE(E(A3=A2;B3=B2);C3-C2;&quot;&quot;)</code></p>
+<p>Ela diz: se esta linha é do mesmo cliente e do mesmo item da linha de cima, mostre quantos dias passaram; se não, deixe em branco. A primeira compra de cada cliente fica vazia, porque não há compra anterior para comparar. Se a coluna aparecer como data em vez de número, mude o formato da coluna D para "Número".</p>
+
+<h2>Passo 3: pegue o valor do meio, não a média</h2>
+<p>Agora calcule a mediana da coluna D só para um item, por exemplo "Granola 500 g":</p>
+<p><code>=MED(SE(B2:B500=&quot;Granola 500 g&quot;;D2:D500))</code></p>
+<p class="nota">No Google Planilhas, coloque a fórmula dentro de ARRAYFORMULA( ). Em versões antigas do Excel, confirme com Ctrl+Shift+Enter. As células em branco da coluna D são ignoradas.</p>
+<p>Por que mediana e não média? Porque sempre aparece alguém que viajou, ficou doente ou comprou num lugar diferente uma vez, e esse intervalo longo puxa a média para cima. Veja um exemplo com sete intervalos de recompra do mesmo produto:</p>
+<div class="scroll"><table>
+<thead><tr><th>Intervalos (dias)</th><th>Média</th><th>Mediana</th></tr></thead>
+<tbody>
+<tr><td>18, 20, 21, 21, 22, 25, 40</td><td>23,9 dias</td><td>21 dias</td></tr>
+</tbody></table></div>
+<p>A maioria volta perto dos 21 dias. A média diria quase 24, só por causa de um cliente que levou 40. Se você lembrasse todo mundo no dia 24, chegaria atrasado para a maior parte.</p>
+
+<h2>Passo 4: confira com o bom senso do produto</h2>
+<p>O número da planilha é um ponto de partida. Antes de usar, compare com o que você sabe do produto:</p>
+<ul>
+<li><b>Produto de consumo:</b> quanto dura a embalagem no uso normal? Um pote que rende umas três semanas e uma mediana de 21 dias se confirmam.</li>
+<li><b>Serviço:</b> qual é o intervalo que você mesmo recomenda? Se você indica corte a cada 30 dias e a mediana deu 45, talvez o cliente esteja esticando porque ninguém lembra.</li>
+<li><b>Poucos dados:</b> com menos de uns 10 intervalos, o número ainda oscila muito. Use a duração do produto ou a sua recomendação até ter mais histórico.</li>
+<li><b>Tamanhos diferentes:</b> 500 g e 1 kg são itens diferentes, com ciclos diferentes. Calcule separado.</li>
+</ul>
+
+<h2>Passo 5: decida o prazo e quando avisar</h2>
+<p>Com a mediana e o bom senso, você define o prazo de retorno de cada item. Essa decisão é sua: é você quem conhece o produto e o cliente. Depois, escolha avisar alguns dias antes, para dar tempo de o cliente se organizar e de você separar o pedido ou encaixar na agenda.</p>
+<div class="scroll"><table>
+<thead><tr><th>Item (exemplo)</th><th>Mediana encontrada</th><th>Prazo definido pelo dono</th><th>Avisar</th></tr></thead>
+<tbody>
+<tr><td>Granola 500 g</td><td>21 dias</td><td>21 dias</td><td>3 dias antes</td></tr>
+<tr><td>Granola 1 kg</td><td>40 dias</td><td>40 dias</td><td>5 dias antes</td></tr>
+<tr><td>Corte masculino</td><td>34 dias</td><td>30 dias (é o que o barbeiro recomenda)</td><td>3 dias antes</td></tr>
+</tbody></table></div>
+<p class="nota">Valores ilustrativos. Use os do seu negócio.</p>
+<p>A mensagem em si pode ser bem simples:</p>
+<div class="msg">Oi, Ana! Aqui é da Granola da Casa. Sua granola de 500 g deve estar no fim. Quer que eu separe outra para você?</div>
+<p>Se quiser mais textos prontos para adaptar, veja os <a href="modelos-mensagem-retorno-whatsapp.html">15 modelos de mensagem de retorno no WhatsApp</a>.</p>
+
+<h2>Revise de tempos em tempos</h2>
+<p>O ciclo muda. Embalagem nova, mudança de estação, um produto que virou presente de fim de ano. Refaça a conta a cada poucos meses, ou quando sentir que os clientes estão voltando bem antes ou bem depois do lembrete.</p>
+
+<h2>Da planilha para a rotina</h2>
+<p>Calcular o ciclo é trabalho de uma tarde. O difícil é, todo dia, olhar a lista e descobrir quem está chegando no prazo, escrever a mensagem e mandar. É aí que a maioria dos negócios para.</p>
+<p>O Não Perca Venda faz essa parte do dia a dia. Você conecta a planilha (Excel ou Google) ou o sistema que já usa, informa o prazo de retorno que definiu para cada item, e o painel mostra quem chamar hoje, com a mensagem pronta e o nome do cliente. O sistema não calcula nem adivinha o prazo: ele usa o número que você decidiu. No plano Manual (R$ 99/mês), você envia com um clique pelo WhatsApp da empresa, sem custo por mensagem. No Automático, os envios saem pela API oficial da Meta, a R$ 0,53 por disparo. Depois, você vê quem respondeu e quem voltou a comprar.</p>
+<p>Se você vende produtos, veja a página para <a href="../para/lojas-de-produtos.html">lojas de produtos</a>. Quer saber quanto está deixando na mesa? Faça a conta na <a href="../#calculadora">calculadora</a> ou peça uma <a href="../#demo">demonstração</a>.</p>
+
+<section class="cta"><h2>Quer a lista de quem chamar hoje pronta todo dia?</h2><p>O Não Perca Venda conecta sua planilha ou seu sistema, usa o prazo de retorno que você define para cada item e mostra quem chamar hoje, com a mensagem pronta para o WhatsApp.</p><p><a class="btn" href="../#demo">Quero uma demonstração</a> &nbsp; <a href="../#calculadora">Calcular quanto estou perdendo</a></p></section>
+<h2>Perguntas frequentes</h2><details><summary>Por que usar a mediana e não a média?</summary><p>Porque intervalos muito longos de poucos clientes, como uma viagem ou uma compra em outro lugar, puxam a média para cima. A mediana mostra o intervalo em que a maioria realmente volta.</p></details><details><summary>Quantas compras preciso para o cálculo ser confiável?</summary><p>Com menos de uns 10 intervalos por item, o número ainda oscila bastante. Até ter mais histórico, use a duração do produto ou o intervalo que você recomenda.</p></details><details><summary>Funciona para serviços, não só produtos?</summary><p>Sim. A conta é a mesma: dias entre um atendimento e o seguinte do mesmo cliente. Compare o resultado com o intervalo que você recomenda.</p></details><details><summary>O Não Perca Venda calcula o ciclo sozinho?</summary><p>Não. Quem define o prazo de retorno de cada item é o dono. O sistema usa esse prazo e a data da última compra para mostrar quem chamar hoje, com a mensagem pronta.</p></details>
+<h2>Leia também</h2><ul><li><a href="pet-shop-lembrete-banho-tutor.html">Pet shop: como lembrar o tutor do banho sem parecer insistente</a></li><li><a href="modelos-mensagem-retorno-whatsapp.html">Mensagem de retorno no WhatsApp: 15 modelos prontos para copiar</a></li><li><a href="lembrete-retorno-clinica-estetica.html">Lembrete de retorno para clínica de estética: quando mandar e o que escrever</a></li><li><a href="como-fazer-o-cliente-voltar-a-comprar.html">Como fazer o cliente voltar a comprar</a></li></ul>
+</article>
+</main>
+<footer><div>
+<p><b>Para quem é:</b> <a href="../para/clinicas-de-estetica.html">Clínicas de estética</a> · <a href="../para/consultorios.html">Consultórios</a> · <a href="../para/saloes-e-barbearias.html">Salões e barbearias</a> · <a href="../para/pet-shops.html">Pet shops</a> · <a href="../para/lojas-de-produtos.html">Lojas de produtos</a></p>
+<p>© 2026 Não Perca Venda · <a href="../">naopercavenda.com.br</a> · <a href="index.html">Blog</a></p>
+</div></footer>
+</body>
+</html>

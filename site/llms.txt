@@ -30,6 +30,7 @@ Usa apenas nome, telefone, item comprado e data. Quem pede para sair deixa de re
 ## Blog
 Guias, dicas e casos simulados (casos com empresas e números fictícios, para ilustrar o uso):
 - [Blog](https://www.naopercavenda.com.br/blog/)
+- [Caso simulado: Loja de suplementos: a reposição oferecida no dia 25, antes do pote acabar](https://www.naopercavenda.com.br/blog/caso-loja-suplementos-reposicao.html): Pote de 30 doses, aviso no dia 25 e envio com um clique: a conta indica 14 compras a mais por mês num exemplo fictício.
 - [Como calcular o ciclo de recompra de cada produto (com planilha de exemplo)](https://www.naopercavenda.com.br/blog/como-calcular-ciclo-de-recompra.html): Três colunas, duas fórmulas e a mediana: o intervalo típico em que o cliente volta a comprar cada item.
 - [Pet shop: como lembrar o tutor do banho sem parecer insistente](https://www.naopercavenda.com.br/blog/pet-shop-lembrete-banho-tutor.html): Uma mensagem na época certa, com o nome do tutor e do pet e um horário sugerido. Se não responder, no máximo mais uma.
 - [Mensagem de retorno no WhatsApp: 15 modelos prontos para copiar](https://www.naopercavenda.com.br/blog/modelos-mensagem-retorno-whatsapp.html): Modelos curtos para copiar, separados por situação: serviço, reposição de produto, quem não respondeu e agradecimento.

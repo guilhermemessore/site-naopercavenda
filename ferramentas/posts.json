@@ -232,5 +232,44 @@
         "r": "Não. Quem define o prazo de retorno de cada item é o dono. O sistema usa esse prazo e a data da última compra para mostrar quem chamar hoje, com a mensagem pronta."
       }
     ]
+  },
+  {
+    "slug": "caso-loja-suplementos-reposicao",
+    "tipo": "caso",
+    "segmento": "Suplementos",
+    "data": "2026-12-25",
+    "emoji": "💪",
+    "cor": "var(--peach)",
+    "h1": "Loja de suplementos: a reposição oferecida no dia 25, antes do pote acabar",
+    "titulo": "Loja de suplementos: reposição no dia 25 (caso simulado)",
+    "descricao": "Caso simulado de loja de suplementos que oferece a reposição pelo WhatsApp no dia 25, antes do pote acabar, com mensagens prontas e a conta aberta do ganho.",
+    "resumo": "Pote de 30 doses, aviso no dia 25 e envio com um clique: a conta indica 14 compras a mais por mês num exemplo fictício.",
+    "leitura_min": 6,
+    "palavras_chave": [
+      "reposição de suplementos",
+      "loja de suplementos fidelizar cliente",
+      "lembrete de recompra suplemento",
+      "mensagem de reposição WhatsApp",
+      "venda recorrente loja de suplementos"
+    ],
+    "corpo_html": "<p class=\"lead\">Neste caso simulado, a dona de uma loja de suplementos define que quem leva um pote de 30 doses recebe a oferta de reposição no dia 25, quando o produto ainda não acabou. Com 220 clientes chegando nesse prazo por mês, a conta indica 14 compras a mais e um saldo estimado de R$ 2.421 por mês, já descontado o plano.</p>\n<p>A loja, a dona e os números são fictícios. A ideia é mostrar, passo a passo, como funciona a reposição com dia marcado numa loja de produtos que o cliente usa todo dia, e como fazer a conta para o seu próprio negócio.</p>\n\n<h2>A loja</h2>\n<p>A Lia tem uma loja pequena de suplementos, com balcão e venda pelo WhatsApp. Os campeões de venda são proteína em pó, creatina e alguns multivitamínicos. Boa parte dos clientes compra sempre a mesma coisa, na mesma marca e no mesmo tamanho.</p>\n<p>O problema dela é conhecido de quem vende produto de uso contínuo: o cliente só lembra de repor quando o pote acaba. Aí ele passa no mercado, entra num site com frete grátis ou compra na loja que estiver mais perto naquele dia. A Lia não perdeu o cliente por preço nem por atendimento. Perdeu porque não estava lá na hora certa.</p>\n\n<h2>Por que o dia 25</h2>\n<p>A Lia olhou o próprio histórico e conversou com os clientes fiéis. Quem usa uma dose por dia gasta um pote de 30 doses em cerca de um mês. Se a oferta chega no dia 30, o pote já acabou e o cliente talvez já tenha comprado em outro lugar. Se chega no dia 25, ainda dá tempo de separar, combinar a retirada ou a entrega, e o cliente não fica sem.</p>\n<p>Essa decisão foi dela. Ninguém melhor do que a dona da loja para saber quanto o produto dura e como os clientes usam. Se quiser fazer essa conta com os seus dados, o guia <a href=\"como-calcular-ciclo-de-recompra.html\">como calcular o ciclo de recompra</a> mostra o passo a passo numa planilha.</p>\n<div class=\"scroll\"><table>\n<thead><tr><th>Item</th><th>Dura em uso diário</th><th>Prazo definido pela Lia</th></tr></thead>\n<tbody>\n<tr><td>Pote de 30 doses</td><td>cerca de 30 dias</td><td>25 dias</td></tr>\n<tr><td>Pote de 60 doses</td><td>cerca de 60 dias</td><td>52 dias</td></tr>\n<tr><td>Pote de 90 doses</td><td>cerca de 90 dias</td><td>80 dias</td></tr>\n</tbody></table></div>\n<p class=\"nota\">Prazos fictícios, definidos pela dona da loja do exemplo.</p>\n\n<h2>Como ficou a rotina</h2>\n<p>A Lia já anotava as vendas numa planilha do Google: nome, telefone, produto e data. Ela conectou essa planilha ao Não Perca Venda e informou o prazo de cada tamanho de pote, uma vez só.</p>\n<p>Todo dia, quando abre a loja, o painel mostra quem chamar hoje: os clientes cuja última compra completou o prazo daquele item. A mensagem já vem pronta, com o nome do cliente e o produto. Ela escolheu o plano Manual: confere a lista e envia com um clique pelo WhatsApp da própria loja, sem custo por mensagem. Leva poucos minutos, entre um atendimento e outro.</p>\n<p>A mensagem do dia 25 ficou assim:</p>\n<div class=\"msg\">Oi, Marcos! Aqui é a Lia, da loja de suplementos. Seu pote de creatina deve estar chegando no fim. Quer que eu separe outro igual para você retirar ou mando entregar? Se preferir não receber esses avisos, é só responder SAIR.</div>\n<p>Para quem não respondeu em alguns dias, ela manda um segundo aviso, uma vez só:</p>\n<div class=\"msg\">Oi, Marcos! Só passando de novo sobre a reposição. Se ainda tiver produto, tudo bem, me avisa quando quiser que eu separe.</div>\n<p>A mensagem fala só de reposição. Nada de promessa de resultado, nada sobre saúde ou desempenho: é um lembrete de que o produto que o cliente já usa está acabando. Mais textos para adaptar estão nos <a href=\"modelos-mensagem-retorno-whatsapp.html\">15 modelos de mensagem de retorno no WhatsApp</a>.</p>\n\n<h2>A conta do mês</h2>\n<p>Quanto a mais entraria se os lembretes tiverem o efeito médio medido em estudos (+14% de retorno sobre quem já volta sozinho):</p>\n<div class=\"scroll\"><table>\n<thead><tr><th>Item</th><th>Clientes no prazo</th><th>Já voltam</th><th>Retornos a mais</th><th>Ticket</th><th>Receita extra</th></tr></thead>\n<tbody>\n<tr><td>Potes (todos os tamanhos)</td><td>220</td><td>45%</td><td>14</td><td style=\"white-space:nowrap\">R$ 180</td><td style=\"white-space:nowrap\">R$ 2.520</td></tr>\n<tr><td colspan=\"5\">Plano Manual</td><td style=\"white-space:nowrap\">− R$ 99,00</td></tr>\n<tr><td colspan=\"5\"><b>Saldo estimado por mês</b></td><td style=\"white-space:nowrap\"><b>R$ 2.421,00</b></td></tr>\n<tr><td colspan=\"5\">Saldo estimado em 12 meses</td><td style=\"white-space:nowrap\">R$ 29.052,00</td></tr>\n</tbody></table></div>\n<p><b>Como calculamos:</b> 220 clientes no prazo × 45% que já voltam sem lembrete × 14% = 13,9, arredondado para 14 retornos a mais. 14 × R$ 180 de ticket = R$ 2.520 de receita extra. Menos R$ 99 do plano Manual = R$ 2.421. É a mesma conta da <a href=\"../#calculadora\">calculadora</a> do site. Simulação, não promessa: o resultado real depende do seu negócio.</p>\n<p>E se a Lia preferisse o plano Automático? Seriam 220 disparos × R$ 0,53 = R$ 116,60 no mês, pela API oficial da Meta, sem precisar clicar em cada envio. O saldo continuaria parecido; a escolha depende de quanto tempo ela tem no balcão.</p>\n<p class=\"nota\">Os 14% vêm do efeito médio de lembretes por mensagem medido numa revisão de estudos sobre comparecimento a consultas de saúde (Gurol-Urganci et al., Cochrane, 2013, <a href=\"https://pubmed.ncbi.nlm.nih.gov/24310741/\">PubMed</a>). Usamos como referência; o efeito numa loja pode ser maior ou menor.</p>\n\n<h2>O que dá para aprender</h2>\n<ul>\n<li><b>Avisar antes de acabar vale mais do que avisar depois.</b> No dia 25, o cliente ainda tem produto e escolhe com calma. No dia 31, ele compra onde estiver.</li>\n<li><b>Cada tamanho tem seu prazo.</b> Pote de 30 e de 90 doses são itens diferentes na planilha.</li>\n<li><b>Mensagem de reposição não é propaganda.</b> Falar do produto que a pessoa já usa, sem promessa, mantém a conversa leve e respeitosa.</li>\n<li><b>Dados mínimos.</b> O sistema usa só nome, telefone, item e data, e quem pede para sair deixa de receber, como pede a LGPD.</li>\n<li><b>No fim do mês, dá para ver o que funcionou.</b> O painel mostra quem respondeu e quem voltou a comprar.</li>\n</ul>\n<p>Vende suplementos, cosméticos, alimentos ou outro produto que acaba? Veja a página para <a href=\"../para/lojas-de-produtos.html\">lojas de produtos</a> ou peça uma <a href=\"../#demo\">demonstração</a> com um exemplo parecido com o seu.</p>\n",
+    "faq": [
+      {
+        "p": "Por que oferecer a reposição antes do pote acabar?",
+        "r": "Porque, quando o produto acaba, o cliente costuma comprar onde estiver mais fácil naquele dia. Avisando alguns dias antes, ele ainda tem produto e tempo de combinar a compra com a sua loja."
+      },
+      {
+        "p": "Quem define o dia do aviso?",
+        "r": "O dono da loja. No Não Perca Venda, você informa o prazo de cada item, por exemplo 25 dias para um pote de 30 doses, e o painel mostra quem chamar quando a última compra completa esse prazo."
+      },
+      {
+        "p": "Posso falar dos benefícios do suplemento na mensagem?",
+        "r": "O mais seguro é não fazer promessas. A mensagem de reposição funciona melhor falando só do produto que o cliente já usa e oferecendo separar ou entregar."
+      },
+      {
+        "p": "Os números deste caso são reais?",
+        "r": "Não. A loja, as pessoas e os números são fictícios, e a conta usa o efeito médio de lembretes medido em estudos. O resultado no seu negócio pode ser maior ou menor."
+      }
+    ]
   }
 ]

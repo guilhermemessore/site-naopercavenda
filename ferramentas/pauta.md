@@ -20,7 +20,6 @@
 ## Próximos temas
 Formato: N. Título — tipo (guia | segmento | caso) — segmento/observação
 
-5. Quanto custa a API oficial do WhatsApp para pequenas empresas — guia
 7. WhatsApp Business ou API oficial: qual usar para lembrete de recompra — guia
 8. Salão de beleza: como encher a agenda do meio da semana com quem já é cliente — segmento — salão
 9. Cliente sumiu? 7 formas de trazer de volta sem dar desconto — guia
@@ -41,6 +40,7 @@ Formato: N. Título — tipo (guia | segmento | caso) — segmento/observação
 24. Caso simulado: café especial vendido por assinatura informal no WhatsApp — caso — alimentos
 
 ## Publicados
+- 2026-12-29 — Quanto custa a API oficial do WhatsApp para pequenas empresas (guia)
 - 2026-12-25 — Caso simulado: loja de suplementos, reposição no dia 25 (caso — suplementos)
 - 2026-12-22 — Como calcular o ciclo de recompra de cada produto (com planilha de exemplo) (guia)
 - 2026-12-18 — Pet shop: como lembrar o tutor do banho sem parecer insistente (segmento — pet shop)

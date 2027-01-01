@@ -21,7 +21,6 @@
 Formato: N. Título — tipo (guia | segmento | caso) — segmento/observação
 
 7. WhatsApp Business ou API oficial: qual usar para lembrete de recompra — guia
-8. Salão de beleza: como encher a agenda do meio da semana com quem já é cliente — segmento — salão
 9. Cliente sumiu? 7 formas de trazer de volta sem dar desconto — guia
 10. Consultório odontológico: lembrete da revisão de 6 meses pelo WhatsApp — segmento — consultórios
 11. LGPD e mensagens de WhatsApp para clientes: o que pode e o que não pode — guia
@@ -40,6 +39,7 @@ Formato: N. Título — tipo (guia | segmento | caso) — segmento/observação
 24. Caso simulado: café especial vendido por assinatura informal no WhatsApp — caso — alimentos
 
 ## Publicados
+- 2027-01-01 — Salão de beleza: como encher a agenda do meio da semana com quem já é cliente (segmento — salão)
 - 2026-12-29 — Quanto custa a API oficial do WhatsApp para pequenas empresas (guia)
 - 2026-12-25 — Caso simulado: loja de suplementos, reposição no dia 25 (caso — suplementos)
 - 2026-12-22 — Como calcular o ciclo de recompra de cada produto (com planilha de exemplo) (guia)

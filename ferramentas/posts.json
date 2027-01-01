@@ -309,5 +309,44 @@
         "r": "Não. No plano Manual do Não Perca Venda (R$ 99/mês), você envia com um clique pelo WhatsApp da empresa, sem custo por mensagem. O plano Automático usa a API oficial, a R$ 0,53 por disparo."
       }
     ]
+  },
+  {
+    "slug": "salao-agenda-meio-da-semana",
+    "tipo": "segmento",
+    "segmento": "Salão de beleza",
+    "data": "2027-01-01",
+    "emoji": "💇‍♀️",
+    "cor": "var(--peach)",
+    "h1": "Salão de beleza: como encher a agenda do meio da semana com quem já é cliente",
+    "titulo": "Salão: como encher a agenda do meio da semana",
+    "descricao": "Como o salão de beleza pode encher terça, quarta e quinta convidando pelo WhatsApp as clientes que estão na época de voltar, sem promoção e sem insistir.",
+    "resumo": "Convide quem está chegando na época de voltar e ofereça primeiro os horários de terça a quinta, sem desconto.",
+    "leitura_min": 6,
+    "palavras_chave": [
+      "encher agenda salão de beleza",
+      "agenda vazia meio da semana salão",
+      "como atrair clientes salão de beleza",
+      "mensagem para cliente salão WhatsApp",
+      "fidelizar clientes salão"
+    ],
+    "corpo_html": "<p class=\"lead\">Para encher a agenda do meio da semana com quem já é cliente, o salão precisa fazer duas coisas: saber quem está chegando na época de voltar e convidar essas clientes, pelo nome, oferecendo primeiro os horários de terça, quarta e quinta. Quem já gosta do seu trabalho e estava mesmo precisando voltar não se importa de vir num dia mais tranquilo. Muitas vezes, até prefere.</p>\n<p>Não é preciso promoção nem \"quarta com desconto\". A maior parte dos buracos do meio da semana vem de clientes que iam voltar de qualquer jeito, mas acabam deixando para sábado, quando a agenda já está lotada. O segredo é chegar antes, com um convite simples, na hora certa.</p>\n\n<h2>Por que a agenda lota no sábado e esvazia na quarta</h2>\n<p>A cliente costuma lembrar do cabelo quando olha no espelho e vê que passou da hora. Aí ela pensa em marcar no primeiro horário livre da rotina dela, que quase sempre é o fim de semana. Resultado: sábado com fila de espera, terça e quarta com cadeira vazia.</p>\n<p>Se o salão avisa alguns dias antes de a cliente perceber, ela ainda tem margem para escolher. E, quando o convite já sugere um horário no meio da semana, boa parte aceita. O que muda não é a vontade de voltar, é o momento em que ela recebe o convite.</p>\n\n<h2>Passo 1: defina de quanto em quanto tempo cada serviço volta</h2>\n<p>Quem define o intervalo é o salão, conforme o serviço e o que a profissional recomenda. Corte, escova, coloração, manicure, sobrancelha: cada um tem o seu ritmo. Anote esse prazo por serviço e use a data do último atendimento de cada cliente para saber quando ela está chegando na época de voltar.</p>\n<div class=\"scroll\"><table>\n<thead><tr><th>Serviço</th><th>Quem define o intervalo</th><th>Quando mandar o convite</th></tr></thead>\n<tbody>\n<tr><td>Manicure e pedicure</td><td>O salão, pelo ritmo da cliente</td><td>2 a 3 dias antes</td></tr>\n<tr><td>Corte</td><td>A cabeleireira, pelo tipo de corte</td><td>5 a 7 dias antes</td></tr>\n<tr><td>Coloração e retoque de raiz</td><td>A colorista</td><td>7 dias antes</td></tr>\n<tr><td>Sobrancelha</td><td>A profissional</td><td>3 a 5 dias antes</td></tr>\n</tbody></table></div>\n<p class=\"nota\">Prazos de aviso sugeridos como ponto de partida. Ajuste à sua agenda: se o sábado lota com duas semanas de antecedência, avise antes.</p>\n\n<h2>Passo 2: ofereça primeiro o meio da semana</h2>\n<p>O convite funciona melhor quando já traz um ou dois horários. E é aí que você escolhe os dias que quer encher. Em vez de perguntar \"quando fica bom para você?\", que quase sempre termina em \"sábado\", ofereça terça, quarta ou quinta.</p>\n<div class=\"msg\">Oi, Juliana! Aqui é a Cris, do Salão Exemplo 💇‍♀️ Já está chegando a época do seu corte. Tenho horário na terça às 14h ou na quarta às 10h. Algum desses fica bom?</div>\n<div class=\"msg\">Oi, Márcia! Seu retoque de raiz completa o prazo semana que vem. Na quinta à tarde a agenda está mais tranquila e dá para fazer com calma. Quer que eu reserve?</div>\n<div class=\"msg\">Oi, Paula! Já faz 15 dias da sua manicure. Tenho um horário na quarta às 11h. Se não der, me fala o melhor dia para você.</div>\n<p>Repare que a última mensagem deixa a porta aberta. Quem realmente só pode no sábado vai dizer, e tudo bem. O objetivo é que o meio da semana seja a primeira opção, não a única.</p>\n<p>Mais textos para adaptar estão nos <a href=\"modelos-mensagem-retorno-whatsapp.html\">15 modelos de mensagem de retorno no WhatsApp</a>.</p>\n\n<h2>Passo 3: olhe quem é cliente de meio de semana</h2>\n<p>Nem toda cliente trabalha em horário comercial. Aposentadas, mães com filhos na escola, profissionais autônomas, quem trabalha em turno: muitas delas já vêm durante a semana, ou viriam se fossem convidadas. Vale anotar na ficha quem costuma marcar de terça a quinta e priorizar esses convites.</p>\n<ul>\n<li><b>Veja o histórico:</b> quem já marcou no meio da semana pelo menos uma vez tende a aceitar de novo.</li>\n<li><b>Pergunte no atendimento:</b> \"Você costuma ter folga em algum dia da semana?\" é uma pergunta simples que vale ouro.</li>\n<li><b>Ofereça o que o sábado não tem:</b> mais tempo, menos barulho, a profissional sem pressa. Não é desconto, é conforto.</li>\n</ul>\n\n<h2>Erros que fazem a cliente ignorar</h2>\n<ul>\n<li><b>Promoção para todo mundo.</b> \"Quarta com 20% off\" na lista de transmissão treina a cliente a esperar desconto e não fala com quem está na época de voltar.</li>\n<li><b>Mensagem sem nome.</b> \"Olá, cliente!\" parece propaganda e vai para o fim da fila.</li>\n<li><b>Mandar toda semana.</b> Um convite por ciclo e, no máximo, um segundo lembrete para quem não respondeu.</li>\n<li><b>Horário ruim.</b> Prefira o horário comercial. Mensagem de salão às 22h incomoda.</li>\n<li><b>Insistir depois do não.</b> Se a cliente pediu para parar de receber, pare.</li>\n</ul>\n\n<h2>Uma rotina de 10 minutos por dia</h2>\n<ol>\n<li>No começo do dia, veja quais clientes estão chegando no prazo de cada serviço.</li>\n<li>Mande o convite para cada uma, com o nome dela e um ou dois horários no meio da semana.</li>\n<li>Encaixe na agenda quem respondeu.</li>\n<li>Para quem não respondeu em alguns dias, um segundo lembrete. Depois, espere o próximo ciclo.</li>\n</ol>\n<p>Com poucas clientes, um caderno dá conta. Com centenas, fica difícil saber todo dia quem chamar, e é justamente aí que a agenda da quarta fica vazia. Para ver a mesma lógica numa barbearia fictícia, com a conta aberta, leia o <a href=\"caso-barbearia-retorno-corte.html\">caso simulado da barbearia</a>.</p>\n<p>O Não Perca Venda faz essa parte do dia a dia. Você conecta a planilha (Excel ou Google) ou o sistema do salão, informa o prazo de cada serviço, e o painel mostra quem chamar hoje, com a mensagem pronta e o nome da cliente. No plano Manual (R$ 99/mês), você envia com um clique pelo WhatsApp do salão, sem custo por mensagem. No Automático, os envios saem pela API oficial da Meta, a R$ 0,53 por disparo. Depois, você vê quem respondeu e quem voltou. Os dados usados são só nome, telefone, serviço e data, e quem pede para sair deixa de receber.</p>\n<p>Veja mais na página para <a href=\"../para/saloes-e-barbearias.html\">salões e barbearias</a>, faça a conta na <a href=\"../#calculadora\">calculadora</a> ou peça uma <a href=\"../#demo\">demonstração</a>.</p>\n",
+    "faq": [
+      {
+        "p": "Preciso dar desconto para encher o meio da semana?",
+        "r": "Não necessariamente. Muitas clientes já iam voltar; convidá-las na época certa, oferecendo primeiro horários de terça a quinta, costuma bastar. Desconto para todos treina a cliente a esperar promoção."
+      },
+      {
+        "p": "Com quantos dias de antecedência mando o convite?",
+        "r": "Depende do serviço e de quanto a sua agenda enche antes. Manicure pede poucos dias; coloração e corte, cerca de uma semana. Ajuste ao ritmo do seu salão."
+      },
+      {
+        "p": "E se a cliente só puder no sábado?",
+        "r": "Tudo bem. O convite oferece primeiro o meio da semana, mas deixa a porta aberta. O objetivo é que terça a quinta sejam a primeira opção, não a única."
+      },
+      {
+        "p": "O Não Perca Venda sabe quando cada cliente deve voltar?",
+        "r": "Quem define o prazo de cada serviço é o salão. Com esse prazo e a data do último atendimento, o painel mostra quem chamar hoje com a mensagem pronta."
+      }
+    ]
   }
 ]
